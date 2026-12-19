@@ -7,7 +7,7 @@
   <a href="mailto:bhanuteja.amula@gmail.com"><img src="https://img.shields.io/badge/Email-0B1117?style=for-the-badge&logo=gmail&logoColor=5EEAD4&labelColor=0B1117" alt="Email"/></a>
 </p>
 
-<img src="assets/stats.svg" width="100%" alt="1st of 45 teams at TCS Tech Day. F0.5 of 0.992 at Amazon ML Challenge 2026. 97.3% precision on agent failures. 265 ms from thermal frame to dashboard."/>
+<img src="assets/stats.svg" width="100%" alt="1st of 45 teams at TCS Tech Day. 0.88 AUC on explainable credit risk (CredX). 97.3% precision on agent failures. 265 ms from thermal frame to dashboard."/>
 
 <br/>
 
@@ -128,7 +128,7 @@ Most AI assistants listen for someone else's cloud. **Phoenix doesn't.** You tal
 
 **0.88** AUC (Gini 0.77) &nbsp;·&nbsp; exact TreeSHAP &nbsp;·&nbsp; credit memo export to PDF, DOCX and HTML
 
-<b><a href="https://github.com/codewithtej1220/CredX">View code &rarr;</a></b>
+<b><a href="https://credx-web-one.vercel.app/">Live demo &rarr;</a> &nbsp;·&nbsp; <a href="https://github.com/codewithtej1220/CredX">View code &rarr;</a></b>
 
 <sub><code>FinTech</code> <code>Credit risk</code> <code>Document AI</code> <code>Fraud analytics</code> <code>XGBoost</code> <code>TreeSHAP</code> <code>LLM copilot</code> <code>FastAPI</code> <code>Next.js</code></sub>
 
@@ -163,20 +163,7 @@ Most AI assistants listen for someone else's cloud. **Phoenix doesn't.** You tal
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-<a href="https://github.com/codewithtej1220/Online-Examination-System"><img src="assets/project-examethos.svg" width="430" alt="Exam-Ethos (OES Pro)"/></a>
-
-**Exam-Ethos (OES Pro)** is a complete AI-proctored examination platform for Admin, Faculty and Student roles: question generation, video and audio proctoring, grading and reports. **Team project.**
-
-**70%** less manual grading &nbsp;·&nbsp; **92%** correlation with human graders &nbsp;·&nbsp; **< 200 ms** responses
-
-<b><a href="https://github.com/codewithtej1220/Online-Examination-System">View code &rarr;</a></b>
-
-<sub><code>Computer vision</code> <code>Audio signal processing</code> <code>Biometrics</code> <code>RAG</code> <code>Gemini</code> <code>React</code> <code>Node.js</code> <code>MySQL</code> <code>TensorFlow</code> <code>RBAC</code></sub>
-
-</td>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
 <a href="https://github.com/codewithtej1220/GraphMind"><img src="assets/project-graphmind.svg" width="430" alt="GraphMind"/></a>
 
@@ -198,8 +185,6 @@ Most AI assistants listen for someone else's cloud. **Phoenix doesn't.** You tal
 
 | Project | What it is | Key techniques |
 |:--|:--|:--|
-| **[ProjectPulse](https://github.com/codewithtej1220/Project-Pulse)** | Reviewed, persistent memory for AI coding agents (team, HackwithHyderabad 3.0) | Human review gate for memories, native MCP server, Hindsight memory layer, Memory Check against agent output |
-| **Amazon ML Challenge 2026** | Business entity resolution | Blocking plus a LightGBM matcher over 60K+ candidate pairs: F0.5 = 0.992, 99.5% precision, 98.0% recall |
 | **MoodSync** | Mood-aware, room-synced music | NLP emotion classification; shared WebSocket rooms whose queue follows the group's mood |
 | **Human Healthcare Hub** | Conversational mental-health space | Chat flow driven by sentiment and context |
 
@@ -215,7 +200,6 @@ Most AI assistants listen for someone else's cloud. **Phoenix doesn't.** You tal
 | Failing runs flagged within 2 steps of onset | **74%** | Agent Observability | Real agent traces |
 | Failing-run tokens avoidable | **71%** | Agent Observability | Real agent traces |
 | Intervention reward vs a fixed playbook | **+41%** | Agent Observability | LinUCB policy evaluation |
-| Entity-resolution F0.5 (precision / recall) | **0.992** (99.5% / 98.0%) | Amazon ML Challenge 2026 | 60K+ candidate pairs |
 | Credit-default AUC (Gini) | **0.88** (0.77) | CredX | Synthetic validation portfolio |
 | Extra profit from 15 selected promotions | **₹11.6 L** | PromoForge | Diwali plan, 8,000-customer retail twin |
 | Frame-to-dashboard latency (inference) | **265 ms** (152 ms) | HawkEye AI | Live AirSim pipeline |
@@ -224,7 +208,6 @@ Most AI assistants listen for someone else's cloud. **Phoenix doesn't.** You tal
 | Human-detection precision | **98.3%** | HawkEye AI | 80 test images |
 | Landmark and filler-word accuracy | **94%** | DialogAI | Session analysis |
 | Time to a full coaching report | **< 15 s** | DialogAI | End-to-end session |
-| Manual grading removed (agreement) | **70%** (0.92 correlation) | Exam-Ethos | LLM vs human graders |
 
 <br/>
 
@@ -237,9 +220,9 @@ Most AI assistants listen for someone else's cloud. **Phoenix doesn't.** You tal
 | | Daily drivers | Also shipped with |
 |:--|:--|:--|
 | **Languages** | Python, TypeScript, SQL | JavaScript, Java, C, C++, R, Dart, HTML5, CSS3 |
-| **Machine learning** | PyTorch, scikit-learn, XGBoost | LightGBM, TensorFlow, SHAP, NumPy, Pandas, HDBSCAN, IsolationForest, k-NN, uplift modelling, demand forecasting, contextual bandits |
+| **Machine learning** | PyTorch, scikit-learn, XGBoost | TensorFlow, SHAP, NumPy, Pandas, HDBSCAN, IsolationForest, k-NN, uplift modelling, demand forecasting, contextual bandits |
 | **Vision and audio** | YOLOv11, SAHI, OpenCV, MediaPipe | DeepFace / FaceNet, head-pose estimation, thermal imagery, Whisper, Librosa |
-| **LLMs and agents** | OpenAI, Claude and Gemini APIs, MCP, Ollama | RAG, LLM-as-judge, prompt engineering, Hindsight, Hugging Face |
+| **LLMs and agents** | OpenAI, Claude and Gemini APIs, MCP, Ollama | RAG, LLM-as-judge, prompt engineering, Hugging Face |
 | **Backend and real-time** | FastAPI, WebSockets, PostgreSQL | Node.js, Express, Socket.IO, REST, JWT, RBAC, Celery, Redis, SQLAlchemy, Alembic, MySQL, SQLite |
 | **Frontend** | React, Next.js, Tailwind CSS | three.js, WebGL, Monaco, React Flow, Chart.js, shadcn/ui, Vite, Flutter |
 | **Infrastructure** | Docker, GitHub Actions, Vercel | Docker Compose, Jenkins, Render, Google Cloud (Vertex AI, BigQuery), NVIDIA CUDA |
@@ -267,8 +250,6 @@ Most AI assistants listen for someone else's cloud. **Phoenix doesn't.** You tal
 |:--|:--|:--|
 | **Winner, 1st of 45 teams** | TCS Tech Day Hackathon, JNTUH | PromoForge (Prometheus), plus a Certificate of Appreciation from TCS |
 | **National round** | Smart India Hackathon 2026 | QuantaVerse |
-| **F0.5 = 0.992** | Amazon ML Challenge 2026 | Business entity resolution |
-| **Team build** | HackwithHyderabad 3.0 | ProjectPulse |
 | **Certified** | Google Cloud, Machine Learning Specialization | Vertex AI pipelines, BigQuery |
 | **Certified** | Generative AI Learning Certification | Prompt engineering, LLM tuning, agentic loops |
 | **Ongoing** | Competitive programming, LeetCode | Data structures and algorithmic optimization |
