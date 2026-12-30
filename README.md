@@ -15,7 +15,7 @@
 <tr>
 <td width="62%" valign="top">
 
-**The short version.** I'm a Computer Science undergraduate at **JNTU Hyderabad** (B.Tech, 2024 to 2028, CGPA 8.03). I build machine-learning systems for problems where **the obvious signal lies**: an agent run returns `200 OK` while it loops forever, a thermal frame looks empty while a 20-pixel person crosses it, a discount looks profitable until you count the customers who would have bought anyway.
+I'm a Computer Science undergraduate at **JNTU Hyderabad** (B.Tech, 2024 to 2028, CGPA 8.03). I build machine-learning systems for problems where **the obvious signal lies**: an agent run returns `200 OK` while it loops forever, a thermal frame looks empty while a 20-pixel person crosses it, a discount looks profitable until you count the customers who would have bought anyway.
 
 My pattern is to build the instrument that shows what is really happening, measure it on held-out data, and then build the system that acts on it.
 
